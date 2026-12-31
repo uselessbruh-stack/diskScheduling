@@ -2,6 +2,8 @@
 
 An interactive educational tool for visualizing and comparing Operating System disk scheduling algorithms. Understand how different scheduling strategies affect disk seek time and I/O performance.
 
+![Disk Scheduling Simulator preview](./preview.png)
+
 ## Overview
 
 Disk Scheduling Simulator is a web-based visualization platform that helps students and developers understand various disk scheduling algorithms used in operating systems. It provides interactive simulations comparing different algorithms side-by-side to demonstrate their performance characteristics and trade-offs.
